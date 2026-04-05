@@ -1,10 +1,9 @@
 # 💫 About Me:
 I'm Huzaifa, a seasoned web developer with over 6 years of experience.
 <br>I specialize in creating Full Stack Web Apps:
-> * ✨PHP | Laravel | Blade
 > * ✨React(M.E.R.N) Stack
 > * ✨.Net C# (Latest)
-
+> * ✨PHP | Laravel | Blade
 
 CMS Development:
 
@@ -36,9 +35,6 @@ Let’s bring your vision to life!
 ![](https://github-readme-stats.vercel.app/api?username=Huzaifa-Sabeeh&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=Huzaifa-Sabeeh&theme=shadow_blue&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Huzaifa-Sabeeh&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Huzaifa-Sabeeh&theme=cobalt2&no-frame=false&no-bg=true&margin-w=4)
 
 ***
 
