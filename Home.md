@@ -16,17 +16,40 @@ I'm Huzaifa, a seasoned web developer with over 6 years of experience.<br>I spec
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Huzaifa-Sabeeh&theme=cobalt2&no-frame=false&no-bg=true&margin-w=4)
 
+***
+
 ## 🚀 Recent Projects
 
-1. Electrominimal (Fullstack Ecommerce MERN APP)
+### 🛍️ Electrominimal (Fullstack E-commerce Web App)
 > * React
+> * React Router
+> * Tailwind CSS
 > * Express
 > * MongoDB
+> * JWT
+> * Vite
 > * Docker
 > * NPM Packages
 > * Monorepo
 
-2. Snooker Manager POS (.Net, C#, Sqlite)
-3. Accuperfect (.Net, C#, MSSQL)
+and more.
 
-### Tnaks for Being Here! Hola!⚡✨
+### 🎱 Snooker Manager POS (.Net, C#, Sqlite)
+> * .Net
+> * C#
+> * Sqlite
+> * Dapper
+
+<img width="100%" height="100%" alt="Snooker Manager POS Dashboard Dark" src="https://github.com/user-attachments/assets/44572964-55b9-428a-abb1-114d5a4f38d0" />
+
+### 📚 Accuperfect (.Net, C#, MSSQL)
+> * .Net
+> * C#
+> * MSSQL
+> * EFCore
+
+<img width="100%" height="100%" alt="Accu Perfect Dashboard" src="https://github.com/user-attachments/assets/a7319738-b048-4bbe-851a-b0ab48c8af4f" />
+
+Check out the portfolio at [mitsoftsolutions.com](mitsoftsolutions.com)
+### Thanks for Being Here! Hola!⚡✨
+
