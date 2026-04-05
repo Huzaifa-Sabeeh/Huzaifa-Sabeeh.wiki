@@ -1,5 +1,29 @@
 # 💫 About Me:
-I'm Huzaifa, a seasoned web developer with over 6 years of experience.<br>I specialize in creating stunning websites on platforms like:<br><br>⚡WordPress<br>⚡Shopify<br>⚡Webflow<br>⚡Wix<br>⚡Squarespace<br>⚡Figma<br>Full Stack Solutions in:<br><br>✨PHP | Laravel | Blade<br>✨React(M.E.R.N) Stack <br>✨.Net C# (Latest)<br><br>Skilled in Problem Solving, Coding, AI agents, Prompt Engineering and Social Media. <br>Let’s bring your vision to life!
+I'm Huzaifa, a seasoned web developer with over 6 years of experience.
+<br>I specialize in creating Full Stack Web Apps:
+> * ✨PHP | Laravel | Blade
+> * ✨React(M.E.R.N) Stack
+> * ✨.Net C# (Latest)
+
+
+CMS Development:
+
+> * ⚡WordPress<br>
+> * ⚡Shopify<br>
+> * ⚡Webflow<br>
+> * ⚡Wix<br>
+> * ⚡Squarespace<br>
+
+Design Tools:
+
+> * ⚡Figma
+> * ⚡Illustrator
+> * ⚡Photoshop
+> * ⚡Canva
+> * ⚡Nano Banana
+
+Skilled in Problem Solving, Coding, AI agents, Prompt Engineering and Social Media Integrations and Automations.
+Let’s bring your vision to life!
 
 
 ## 🌐 Socials:
