@@ -16,10 +16,17 @@ I'm Huzaifa, a seasoned web developer with over 6 years of experience.<br>I spec
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Huzaifa-Sabeeh&theme=cobalt2&no-frame=false&no-bg=true&margin-w=4)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## 🚀 Recent Projects
 
----
-[![](https://visitcount.itsvg.in/api?id=Huzaifa-Sabeeh&icon=0&color=0)](https://visitcount.itsvg.in)
+1. Electrominimal (Fullstack Ecommerce MERN APP)
+> * React
+> * Express
+> * MongoDB
+> * Docker
+> * NPM Packages
+> * Monorepo
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+2. Snooker Manager POS (.Net, C#, Sqlite)
+3. Accuperfect (.Net, C#, MSSQL)
+
+### Tnaks for Being Here! Hola!⚡✨
